@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vương Đức Hùng · AI Engineer</title>
+    <meta
+      name="description"
+      content="Danh mục dự án AI của Vương Đức Hùng. Xem kết quả truy xuất tiếng Việt, trợ lý học tập LearnTube và bản demo theo dõi bóng tennis."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Apply an explicit preference before the first paint, even on a dark OS.
+      try {
+        if (localStorage.getItem("vdh-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch {}
+    </script>
+    <meta property="og:title" content="Vương Đức Hùng · AI Engineer" />
+    <meta
+      property="og:description"
+      content="Danh mục dự án AI của Vương Đức Hùng. Xem kết quả truy xuất tiếng Việt, trợ lý học tập LearnTube và bản demo theo dõi bóng tennis."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="alternate" hreflang="vi" href="index.html" />
+    <link rel="alternate" hreflang="en" href="en.html" />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/neural-720.webp"
+      media="(max-width: 760px)"
+      fetchpriority="high"
+    />
+    <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/manrope-vi.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="portfolio.js" defer></script>
+  </head>
+  <body id="top">
+    <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+      <defs>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+          <rect x="2" y="4.5" width="20" height="15" rx="3" />
+          <path d="m3 6 7.8 6a2 2 0 0 0 2.4 0L21 6" />
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+        <symbol id="icon-layers" viewBox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5" />
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+          <path
+            stroke="none"
+            fill="currentColor"
+            d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.38-3.91-1.38-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.76 2.71 1.25 3.37.95a2.46 2.46 0 0 1 .73-1.55c-2.58-.3-5.29-1.29-5.29-5.73 0-1.26.45-2.3 1.2-3.11-.12-.29-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19a11.3 11.3 0 0 1 5.8 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.59.24 2.78.12 3.07.75.81 1.2 1.85 1.2 3.11 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+          />
+        </symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            fill-rule="evenodd"
+            d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.95a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9v10h3.1v-5.14c0-2.9 3.3-3.08 3.3 0V19h3.1v-5.8c0-5.2-4.55-5.18-6.5-2.77V9z"
+          />
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="m8 12 2.7 2.7L16 9" />
+        </symbol>
+        <symbol id="icon-file" viewBox="0 0 24 24">
+          <path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6m-6 4h5" />
+        </symbol>
+        <symbol id="icon-google" viewBox="0 0 24 24">
+          <path
+            fill="#4285f4"
+            d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.6h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.8c2.3-2.1 3.6-5.2 3.6-8.9Z"
+          />
+          <path
+            fill="#34a853"
+            d="M12 24c3.2 0 6-1 7.9-2.8l-3.8-3a7.2 7.2 0 0 1-10.8-3.9H1.2v3.1A12 12 0 0 0 12 24Z"
+          />
+          <path fill="#fbbc05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.2a12.1 12.1 0 0 0 0 10.8Z" />
+          <path
+            fill="#ea4335"
+            d="M12 4.7c1.8 0 3.4.6 4.6 1.8L20 3A11.6 11.6 0 0 0 12 0 12 12 0 0 0 1.2 6.6l4.1 3.1A7.2 7.2 0 0 1 12 4.7Z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <a href="#main" class="skip">Đến nội dung chính</a>
+    <header>
+      <div class="wrap bar">
+        <a href="#top" class="logo" aria-label="VDH · Vương Đức Hùng"
+          ><img src="assets/wordmark.svg" width="86" height="30" alt="VDH"
+        /></a>
+        <nav id="navigation" aria-label="Điều hướng chính">
+          <a href="#about" aria-current="location">Giới thiệu</a><a href="#work">Dự án</a
+          ><a href="#skills">Kỹ năng</a><a href="#certificates">Chứng chỉ</a>
+        </nav>
+        <div class="utilities">
+          <a class="language" href="en.html" hreflang="en" aria-label="VI / EN · Read in English"
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4.3" ry="9.5" />
+              <path d="M2.5 12h19" /></svg
+            ><span class="current">VI</span><span class="slash">/</span><span>EN</span></a
+          >
+          <button type="button" class="theme-toggle" aria-label="Chuyển sang giao diện tối" hidden>
+            <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" />
+            </svg>
+            <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              />
+            </svg>
+          </button>
+          <a href="#contact" class="contact-link"
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-mail"></use></svg
+            >Liên hệ</a
+          >
+          <button
+            type="button"
+            hidden
+            aria-label="Menu"
+            class="menu"
+            aria-controls="navigation"
+            aria-expanded="false"
+          >
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 6h18M3 12h18M3 18h18" /></svg
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-close"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="about" aria-labelledby="name">
+        <div class="wrap intro">
+          <div class="art" aria-hidden="true">
+            <picture
+              ><source media="(max-width: 760px)" srcset="assets/neural-720.webp" />
+              <img
+                src="assets/neural-1200.webp"
+                alt=""
+                width="1200"
+                height="800"
+                fetchpriority="high"
+            /></picture>
+            <div class="sparkles"></div>
+          </div>
+          <div class="copy">
+            <p class="available" lang="en">Open to work</p>
+            <h1 id="name">Vương Đức Hùng <span>AI Engineer</span></h1>
+            <p class="pitch">
+              Mình là sinh viên năm cuối ngành Công nghệ thông tin, có kiến thức nền tảng về Machine
+              Learning và Deep Learning. Mình mong muốn được làm việc với dữ liệu thực tế, cùng các
+              kỹ sư đưa mô hình AI vào sản phẩm và cải thiện mô hình dựa trên phản hồi của người
+              dùng.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#work"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-layers"></use></svg
+                >Xem dự án</a
+              >
+              <a
+                class="button secondary"
+                href="assets/AI_ENGINEER_VUONG_DUC_HUNG_CV.pdf"
+                download="AI_ENGINEER_VUONG_DUC_HUNG_CV.pdf"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4" /></svg
+                >Tải CV</a
+              >
+            </div>
+            <div class="social">
+              <a href="https://github.com/vdhung204"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-github"></use></svg
+                >GitHub</a
+              ><a href="https://www.linkedin.com/in/vdhung204/"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-linkedin"></use></svg
+                >LinkedIn</a
+              ><a href="mailto:vuongduchung2004@gmail.com"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-mail"></use></svg
+                >Email</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="work" class="wrap section" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">Dự án nổi bật</h2>
+          <div hidden class="filters" role="group" aria-label="Lọc dự án">
+            <button type="button" data-filter="all" aria-pressed="true">Tất cả</button
+            ><button type="button" data-filter="rag" aria-pressed="false">NLP & RAG</button
+            ><button type="button" data-filter="vision" aria-pressed="false">
+              Computer Vision
+            </button>
+          </div>
+        </div>
+        <div class="projects">
+          <article class="project" id="chunking" data-type="rag">
+            <div class="cover">
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/lab-cover.webp"
+                width="1120"
+                height="630"
+                alt="Vietnamese Chunking Lab sau khi chia đoạn và tạo chỉ mục cho văn bản tiếng Việt"
+              />
+            </div>
+            <div class="body">
+              <span class="category">NLP · RAG</span>
+              <h3>Vietnamese Semantic Chunking</h3>
+              <p>
+                Tìm cách chia văn bản để hệ thống hỏi đáp lấy đủ bằng chứng tiếng Việt trong một
+                đoạn duy nhất.
+              </p>
+              <strong class="result"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >Tăng tỷ lệ truy xuất đủ bằng chứng ở cả 16 thiết lập</strong
+              >
+              <ul class="tags">
+                <li>Python</li>
+                <li>Streamlit</li>
+                <li>Ollama</li>
+              </ul>
+              <div class="project-actions">
+                <details>
+                  <summary>
+                    Xem chi tiết<span class="sr"> · Vietnamese Semantic Chunking</span>
+                  </summary>
+                  <div class="study">
+                    <span class="category">Nghiên cứu cá nhân</span>
+                    <h3 class="study-title">Vietnamese Semantic Chunking</h3>
+                    <p>
+                      Mình xây ứng dụng hỏi đáp bằng Streamlit và Qwen chạy qua Ollama. Khi trả lời,
+                      ứng dụng hiển thị cả đoạn nguồn để người đọc đối chiếu.
+                    </p>
+                    <p>
+                      Trên XQuAD và MLQA tiếng Việt, mình so sánh 5 phương pháp cơ sở và 5 biến thể.
+                      Khi bỏ phần chồng lấn thích ứng, tỷ lệ truy xuất đủ bằng chứng trong một đoạn
+                      tăng ở cả 16 thiết lập đã thử. Biểu đồ dưới đây cho thấy 8 thiết lập dùng
+                      chính sách skip.
+                    </p>
+                    <figure class="screenshots">
+                      <a href="assets/lab-results.webp" target="_blank" rel="noopener">
+                        <img
+                          loading="lazy"
+                          decoding="async"
+                          width="1120"
+                          height="880"
+                          src="assets/lab-results.webp"
+                          alt="Kết quả truy xuất câu hỏi về các dạng dữ liệu kinh tế cơ bản trong Vietnamese Chunking Lab"
+                        />
+                        Xem ảnh kết quả ở kích thước gốc
+                      </a>
+                      <figcaption>
+                        Văn bản mẫu từ
+                        <a href="https://www.voer.edu.vn/c/kinh-te-luong/2d2e6a46"
+                          >Kinh tế lượng · VOER</a
+                        >
+                        · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+                      </figcaption>
+                    </figure>
+                    <figure class="chart">
+                      <figcaption>Mức tăng khi bỏ phần chồng lấn</figcaption>
+                      <p>
+                        Chênh lệch với cách chia chồng lấn thích ứng ở cùng ngân sách token, tính
+                        theo điểm phần trăm (chính sách skip).
+                      </p>
+                      <fieldset hidden>
+                        <legend class="sr">Ngân sách token</legend>
+                        <input
+                          type="radio"
+                          id="budget400"
+                          name="budget"
+                          value="400"
+                          checked
+                        /><label for="budget400">400 token</label
+                        ><input type="radio" id="budget800" name="budget" value="800" /><label
+                          for="budget800"
+                          >800 token</label
+                        >
+                      </fieldset>
+                      <div aria-live="polite" aria-atomic="true">
+                        <span class="budget">400 token</span>
+                        <div class="bar-row">
+                          <span>XQuAD article</span
+                          ><span class="track"><i style="width: 96.75%"></i></span
+                          ><strong>+3,87</strong>
+                        </div>
+                        <div class="bar-row">
+                          <span>XQuAD paragraph</span
+                          ><span class="track"><i style="width: 34%"></i></span
+                          ><strong>+1,36</strong>
+                        </div>
+                        <div class="bar-row">
+                          <span>MLQA Vietnamese</span
+                          ><span class="track"><i style="width: 54%"></i></span
+                          ><strong>+2,16</strong>
+                        </div>
+                        <div class="bar-row">
+                          <span>MLQA held-out</span
+                          ><span class="track"><i style="width: 66.25%"></i></span
+                          ><strong>+2,65</strong>
+                        </div>
+                      </div>
+                    </figure>
+                    <div class="sources">
+                      <a href="https://github.com/vdhung204/vietnamese_chunking"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-github"></use></svg
+                        >Mã nguồn</a
+                      ><a
+                        href="https://github.com/vdhung204/vietnamese_chunking/blob/main/FINAL_RESEARCH_SUMMARY.md"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-file"></use></svg
+                        >Báo cáo đánh giá</a
+                      >
+                    </div>
+                  </div>
+                </details>
+                <a
+                  aria-label="GitHub · Vietnamese Semantic Chunking"
+                  href="https://github.com/vdhung204/vietnamese_chunking"
+                  ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#icon-github"></use></svg
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project" id="youtube-ai" data-type="rag">
+            <div class="cover app-views">
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/learntube-home-small.webp"
+                width="240"
+                height="403"
+                alt="LearnTube · Trang chủ"
+              />
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/learntube-quiz-small.webp"
+                width="240"
+                height="412"
+                alt="LearnTube · Câu hỏi"
+              />
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/learntube-review-small.webp"
+                width="240"
+                height="418"
+                alt="LearnTube · Kết quả"
+              />
+            </div>
+            <div class="body">
+              <span class="category">GenAI · RAG</span>
+              <h3>LearnTube</h3>
+              <p>
+                Trợ lý học tập tạo câu hỏi và thẻ ôn tập từ video YouTube, kèm mốc thời gian để xem
+                lại đoạn liên quan.
+              </p>
+              <strong class="result"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >AI & Backend trong nhóm 4 người</strong
+              >
+              <ul class="tags">
+                <li>Python</li>
+                <li>ChromaDB</li>
+                <li>Gemini API</li>
+              </ul>
+              <div class="project-actions">
+                <details>
+                  <summary>Xem chi tiết<span class="sr"> · LearnTube</span></summary>
+                  <div class="study">
+                    <span class="category">AI & Backend Developer · Nhóm 4 người</span>
+                    <h3 class="study-title">LearnTube</h3>
+                    <p>
+                      Khi người học trả lời sai, LearnTube gợi ý chủ đề cần ôn và đưa họ về đúng
+                      đoạn video. Mình phụ trách tìm các đoạn liên quan, đối chiếu câu trả lời của
+                      AI với nội dung gốc và xây dựng tính năng tạo câu hỏi, thẻ ôn tập.
+                    </p>
+                    <p>
+                      Mình giữ mốc thời gian xuyên suốt quá trình xử lý và dùng độ tương đồng ngữ
+                      nghĩa để loại các câu hỏi trùng ý, kể cả khi cách diễn đạt khác nhau.
+                    </p>
+                    <figure class="screenshots">
+                      <div class="app-views">
+                        <a href="assets/learntube-home.webp" target="_blank" rel="noopener"
+                          ><img
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                            src="assets/learntube-home-small.webp"
+                            width="240"
+                            height="403"
+                            alt=""
+                          />Trang chủ</a
+                        >
+                        <a href="assets/learntube-quiz.webp" target="_blank" rel="noopener"
+                          ><img
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                            src="assets/learntube-quiz-small.webp"
+                            width="240"
+                            height="412"
+                            alt=""
+                          />Câu hỏi</a
+                        >
+                        <a href="assets/learntube-review.webp" target="_blank" rel="noopener"
+                          ><img
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                            src="assets/learntube-review-small.webp"
+                            width="240"
+                            height="418"
+                            alt=""
+                          />Kết quả</a
+                        >
+                      </div>
+                      <figcaption>
+                        Chọn một màn hình để xem ảnh gốc từ bài thuyết trình của nhóm.
+                      </figcaption>
+                    </figure>
+                    <ol class="pipeline">
+                      <li>
+                        <b>Xử lý phụ đề</b>
+                        <p>
+                          Làm sạch văn bản và chia đoạn bằng Python, giữ thời gian bắt đầu của từng
+                          đoạn.
+                        </p>
+                      </li>
+                      <li>
+                        <b>Tìm đoạn liên quan</b>
+                        <p>
+                          Tạo vector bằng Sentence Transformers và truy xuất theo ngữ nghĩa qua
+                          ChromaDB.
+                        </p>
+                      </li>
+                      <li>
+                        <b>Tạo bài ôn tập</b>
+                        <p>Dùng Gemini tạo nội dung, kiểm tra với nguồn và gắn mốc xem lại.</p>
+                      </li>
+                    </ol>
+                    <div class="sources">
+                      <a href="https://github.com/vdhung204/youtube-ai-learning-assistant"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-github"></use></svg
+                        >Mã nguồn</a
+                      >
+                    </div>
+                  </div>
+                </details>
+                <a
+                  aria-label="GitHub · LearnTube"
+                  href="https://github.com/vdhung204/youtube-ai-learning-assistant"
+                  ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#icon-github"></use></svg
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project" id="tennis" data-type="vision">
+            <div class="cover">
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/tracking-poster.webp"
+                width="848"
+                height="477"
+                alt="Khung hình demo theo dõi bóng tennis với vị trí người chơi và sơ đồ sân"
+              />
+            </div>
+            <div class="body">
+              <span class="category">Computer Vision</span>
+              <h3>Tennis Ball Tracking</h3>
+              <p>
+                Phát hiện và theo dõi bóng tennis qua từng khung hình, sau đó vẽ quỹ đạo bóng trên
+                video bằng OpenCV.
+              </p>
+              <strong class="result"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >F1 đạt 80,57% trên tập kiểm thử</strong
+              >
+              <ul class="tags">
+                <li>PyTorch</li>
+                <li>OpenCV</li>
+                <li>YOLO11s</li>
+              </ul>
+              <div class="project-actions">
+                <details>
+                  <summary>Xem chi tiết<span class="sr"> · Tennis Ball Tracking</span></summary>
+                  <div class="study">
+                    <span class="category">Dự án cá nhân · Thị giác máy tính</span>
+                    <h3 class="study-title">Tennis Ball Tracking</h3>
+                    <p>
+                      Mình trích xuất khung hình từ video, gán nhãn tâm bóng bằng CVAT và chia dữ
+                      liệu theo từng pha bóng. Mình dùng cùng một quy trình đánh giá cho CNN,
+                      TrackNetV2 và YOLO11.
+                    </p>
+                    <p>
+                      Với sai số tâm cho phép là 5 px trên 4.673 khung hình kiểm thử, YOLO11s bản cơ
+                      sở đạt F1 80,57%. Cấu hình được chọn trên tập xác thực đạt F1 75,37% trên cùng
+                      tập kiểm thử. Vì vậy, mình dùng bản cơ sở cho video minh họa.
+                    </p>
+                    <video
+                      aria-label="Demo quỹ đạo bóng tennis"
+                      muted
+                      playsinline
+                      controls
+                      preload="none"
+                      data-poster="assets/tracking-poster.webp"
+                      src="assets/tracking.mp4"
+                    ></video>
+                    <div class="sources">
+                      <a href="https://github.com/vdhung204/tennis-ball-tracking"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-github"></use></svg
+                        >Mã nguồn</a
+                      ><a
+                        href="https://github.com/vdhung204/tennis-ball-tracking/blob/main/demo/README.md"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-file"></use></svg
+                        >Thông tin demo</a
+                      >
+                    </div>
+                  </div>
+                </details>
+                <a
+                  aria-label="GitHub · Tennis Ball Tracking"
+                  href="https://github.com/vdhung204/tennis-ball-tracking"
+                  ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#icon-github"></use></svg
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="wrap section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Kỹ năng</h2>
+        <div class="skills">
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" /></svg
+              >Lập trình
+            </h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>C/C++</li>
+              <li>Java</li>
+              <li>C#</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M12 6a3.5 3.5 0 0 0-7 0 4 4 0 0 0-2 6.5 4.3 4.3 0 0 0 2 6A3.7 3.7 0 0 0 12 18V6Zm0 0a3.5 3.5 0 0 1 7 0 4 4 0 0 1 2 6.5 4.3 4.3 0 0 1-2 6A3.7 3.7 0 0 1 12 18M5 6q0 2 2 2m-2 10q0-3 3-3m11-9q0 2-2 2m2 10q0-3-3-3"
+                /></svg
+              >AI & Machine Learning
+            </h3>
+            <ul class="tags">
+              <li>PyTorch</li>
+              <li>scikit-learn</li>
+              <li>OpenCV</li>
+              <li>Sentence Transformers</li>
+            </ul>
+          </div>
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-layers"></use></svg
+              >RAG & công cụ
+            </h3>
+            <ul class="tags">
+              <li>ChromaDB</li>
+              <li>Ollama</li>
+              <li>Git</li>
+              <li>Streamlit</li>
+              <li>CVAT</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <div class="wrap section credentials">
+        <section aria-labelledby="education-title">
+          <h2 id="education-title">Học vấn</h2>
+          <div class="education">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 4 12 0v-6m4-2v7" />
+            </svg>
+            <div>
+              <h3>Trường Đại học Giao thông Vận tải</h3>
+              <p>Kỹ sư Công nghệ thông tin · 2022 – nay</p>
+            </div>
+          </div>
+        </section>
+        <section id="certificates" aria-labelledby="cert-title">
+          <h2 id="cert-title">Chứng chỉ</h2>
+          <div class="certs">
+            <a href="https://coursera.org/verify/professional-cert/WMEWMYL3BKQF"
+              ><svg class="google" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-google"></use>
+              </svg>
+              <div>
+                <h3>Google AI Professional Certificate</h3>
+                <p>Coursera · Tháng 12/2026</p>
+              </div>
+              <span
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >Xác minh</span
+              ></a
+            ><a href="https://coursera.org/verify/professional-cert/K12VUF71OTIR"
+              ><svg class="google" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-google"></use>
+              </svg>
+              <div>
+                <h3>Google Cybersecurity Professional Certificate</h3>
+                <p>Coursera · Tháng 11/2026</p>
+              </div>
+              <span
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >Xác minh</span
+              ></a
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="invitation">
+          <div>
+            <h2>Kết nối với mình</h2>
+            <p>Mình sẵn sàng làm việc toàn thời gian ở vị trí AI Engineer Intern hoặc Fresher.</p>
+          </div>
+          <div class="email">
+            <a href="mailto:vuongduchung2004@gmail.com"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-mail"></use></svg
+              >vuongduchung2004@gmail.com</a
+            ><button hidden type="button" aria-label="Sao chép email">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="8" y="8" width="13" height="13" rx="3" />
+                <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2" />
+              </svg></button
+            ><span role="status"></span>
+          </div>
+        </div>
+        <div class="bottom">
+          <a href="#top">© Vương Đức Hùng</a>
+          <div class="social">
+            <a href="https://github.com/vdhung204"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-github"></use></svg
+              >GitHub</a
+            ><a href="https://www.linkedin.com/in/vdhung204/"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-linkedin"></use></svg
+              >LinkedIn</a
+            ><a href="assets/AI_ENGINEER_VUONG_DUC_HUNG_CV.pdf"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-file"></use></svg
+              >Xem CV</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="study-title">
+      <div class="window">
+        <form method="dialog">
+          <button aria-label="Đóng" autofocus>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-close"></use>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </body>
+</html>

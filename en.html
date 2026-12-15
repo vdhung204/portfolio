@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vương Đức Hùng · AI Engineer</title>
+    <meta
+      name="description"
+      content="Vương Đức Hùng’s AI engineering portfolio. Explore Vietnamese retrieval benchmarks, LearnTube’s learning tools, and a tennis ball tracking demo."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Apply an explicit preference before the first paint, even on a dark OS.
+      try {
+        if (localStorage.getItem("vdh-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch {}
+    </script>
+    <meta property="og:title" content="Vương Đức Hùng · AI Engineer" />
+    <meta
+      property="og:description"
+      content="Vương Đức Hùng’s AI engineering portfolio. Explore Vietnamese retrieval benchmarks, LearnTube’s learning tools, and a tennis ball tracking demo."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="alternate" hreflang="vi" href="index.html" />
+    <link rel="alternate" hreflang="en" href="en.html" />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/neural-720.webp"
+      media="(max-width: 760px)"
+      fetchpriority="high"
+    />
+    <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/manrope-vi.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="portfolio.js" defer></script>
+  </head>
+  <body id="top">
+    <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+      <defs>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+          <rect x="2" y="4.5" width="20" height="15" rx="3" />
+          <path d="m3 6 7.8 6a2 2 0 0 0 2.4 0L21 6" />
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+        <symbol id="icon-layers" viewBox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5" />
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+          <path
+            stroke="none"
+            fill="currentColor"
+            d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.38-3.91-1.38-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.76 2.71 1.25 3.37.95a2.46 2.46 0 0 1 .73-1.55c-2.58-.3-5.29-1.29-5.29-5.73 0-1.26.45-2.3 1.2-3.11-.12-.29-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19a11.3 11.3 0 0 1 5.8 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.59.24 2.78.12 3.07.75.81 1.2 1.85 1.2 3.11 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+          />
+        </symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            fill-rule="evenodd"
+            d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.95a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9v10h3.1v-5.14c0-2.9 3.3-3.08 3.3 0V19h3.1v-5.8c0-5.2-4.55-5.18-6.5-2.77V9z"
+          />
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="m8 12 2.7 2.7L16 9" />
+        </symbol>
+        <symbol id="icon-file" viewBox="0 0 24 24">
+          <path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6m-6 4h5" />
+        </symbol>
+        <symbol id="icon-google" viewBox="0 0 24 24">
+          <path
+            fill="#4285f4"
+            d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.6h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.8c2.3-2.1 3.6-5.2 3.6-8.9Z"
+          />
+          <path
+            fill="#34a853"
+            d="M12 24c3.2 0 6-1 7.9-2.8l-3.8-3a7.2 7.2 0 0 1-10.8-3.9H1.2v3.1A12 12 0 0 0 12 24Z"
+          />
+          <path fill="#fbbc05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.2a12.1 12.1 0 0 0 0 10.8Z" />
+          <path
+            fill="#ea4335"
+            d="M12 4.7c1.8 0 3.4.6 4.6 1.8L20 3A11.6 11.6 0 0 0 12 0 12 12 0 0 0 1.2 6.6l4.1 3.1A7.2 7.2 0 0 1 12 4.7Z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a href="#top" class="logo" aria-label="VDH · Vương Đức Hùng"
+          ><img src="assets/wordmark.svg" width="86" height="30" alt="VDH"
+        /></a>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#about" aria-current="location">About</a><a href="#work">Projects</a
+          ><a href="#skills">Skills</a><a href="#certificates">Certificates</a>
+        </nav>
+        <div class="utilities">
+          <a class="language" href="index.html" hreflang="vi" aria-label="VI / EN · Đọc tiếng Việt"
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4.3" ry="9.5" />
+              <path d="M2.5 12h19" /></svg
+            ><span>VI</span><span class="slash">/</span><span class="current">EN</span></a
+          >
+          <button type="button" class="theme-toggle" aria-label="Switch to dark mode" hidden>
+            <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" />
+            </svg>
+            <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              />
+            </svg>
+          </button>
+          <a href="#contact" class="contact-link"
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-mail"></use></svg
+            >Contact</a
+          >
+          <button
+            type="button"
+            hidden
+            aria-label="Menu"
+            class="menu"
+            aria-controls="navigation"
+            aria-expanded="false"
+          >
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 6h18M3 12h18M3 18h18" /></svg
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-close"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="about" aria-labelledby="name">
+        <div class="wrap intro">
+          <div class="art" aria-hidden="true">
+            <picture
+              ><source media="(max-width: 760px)" srcset="assets/neural-720.webp" />
+              <img
+                src="assets/neural-1200.webp"
+                alt=""
+                width="1200"
+                height="800"
+                fetchpriority="high"
+            /></picture>
+            <div class="sparkles"></div>
+          </div>
+          <div class="copy">
+            <p class="available">Open to work</p>
+            <h1 id="name">Vương Đức Hùng <span>AI Engineer</span></h1>
+            <p class="pitch">
+              I’m a final-year IT student with a foundation in machine learning and deep learning. I
+              want to work with real-world data, collaborate with engineers to bring AI models into
+              products, and improve those models based on user feedback.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#work"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-layers"></use></svg
+                >View projects</a
+              >
+              <a
+                class="button secondary"
+                href="assets/AI_ENGINEER_VUONG_DUC_HUNG_CV.pdf"
+                download="AI_ENGINEER_VUONG_DUC_HUNG_CV.pdf"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4" /></svg
+                >Download CV</a
+              >
+            </div>
+            <div class="social">
+              <a href="https://github.com/vdhung204"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-github"></use></svg
+                >GitHub</a
+              ><a href="https://www.linkedin.com/in/vdhung204/"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-linkedin"></use></svg
+                >LinkedIn</a
+              ><a href="mailto:vuongduchung2004@gmail.com"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-mail"></use></svg
+                >Email</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="work" class="wrap section" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">Featured projects</h2>
+          <div hidden class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true">All</button
+            ><button type="button" data-filter="rag" aria-pressed="false">NLP & RAG</button
+            ><button type="button" data-filter="vision" aria-pressed="false">
+              Computer Vision
+            </button>
+          </div>
+        </div>
+        <div class="projects">
+          <article class="project" id="chunking" data-type="rag">
+            <div class="cover">
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/lab-cover.webp"
+                width="1120"
+                height="630"
+                alt="Vietnamese Chunking Lab after splitting and indexing a Vietnamese document"
+              />
+            </div>
+            <div class="body">
+              <span class="category">NLP · RAG</span>
+              <h3>Vietnamese Semantic Chunking</h3>
+              <p>
+                Testing how to split Vietnamese documents so one retrieved passage contains all the
+                evidence needed to answer a question.
+              </p>
+              <strong class="result"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >Improved recall in 16 of 16 settings</strong
+              >
+              <ul class="tags">
+                <li>Python</li>
+                <li>Streamlit</li>
+                <li>Ollama</li>
+              </ul>
+              <div class="project-actions">
+                <details>
+                  <summary>
+                    View details<span class="sr"> · Vietnamese Semantic Chunking</span>
+                  </summary>
+                  <div class="study">
+                    <span class="category">Independent research</span>
+                    <h3 class="study-title">Vietnamese Semantic Chunking</h3>
+                    <p>
+                      I built a Streamlit Q&A prototype using Qwen via Ollama. Each answer comes
+                      with its source passages so readers can check the evidence.
+                    </p>
+                    <p>
+                      I compared five baselines and five variants on Vietnamese XQuAD and MLQA.
+                      Removing adaptive overlap improved single-chunk complete-evidence recall in
+                      all 16 settings. The chart shows the eight settings that used the skip policy.
+                    </p>
+                    <figure class="screenshots">
+                      <a href="assets/lab-results.webp" target="_blank" rel="noopener">
+                        <img
+                          loading="lazy"
+                          decoding="async"
+                          width="1120"
+                          height="880"
+                          src="assets/lab-results.webp"
+                          alt="Vietnamese Chunking Lab retrieval results for a question about types of economic data"
+                        />
+                        View full-size retrieval results
+                      </a>
+                      <figcaption>
+                        Sample text from
+                        <a href="https://www.voer.edu.vn/c/kinh-te-luong/2d2e6a46"
+                          >Kinh tế lượng · VOER</a
+                        >
+                        · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+                      </figcaption>
+                    </figure>
+                    <figure class="chart">
+                      <figcaption>Recall gains without overlap</figcaption>
+                      <p>
+                        Percentage point gains over adaptive overlap at the same token budget, using
+                        the skip policy.
+                      </p>
+                      <fieldset hidden>
+                        <legend class="sr">Token budget</legend>
+                        <input
+                          type="radio"
+                          id="budget400"
+                          name="budget"
+                          value="400"
+                          checked
+                        /><label for="budget400">400 tokens</label
+                        ><input type="radio" id="budget800" name="budget" value="800" /><label
+                          for="budget800"
+                          >800 tokens</label
+                        >
+                      </fieldset>
+                      <div aria-live="polite" aria-atomic="true">
+                        <span class="budget">400 tokens</span>
+                        <div class="bar-row">
+                          <span>XQuAD article</span
+                          ><span class="track"><i style="width: 96.75%"></i></span
+                          ><strong>+3.87</strong>
+                        </div>
+                        <div class="bar-row">
+                          <span>XQuAD paragraph</span
+                          ><span class="track"><i style="width: 34%"></i></span
+                          ><strong>+1.36</strong>
+                        </div>
+                        <div class="bar-row">
+                          <span>MLQA Vietnamese</span
+                          ><span class="track"><i style="width: 54%"></i></span
+                          ><strong>+2.16</strong>
+                        </div>
+                        <div class="bar-row">
+                          <span>MLQA held-out</span
+                          ><span class="track"><i style="width: 66.25%"></i></span
+                          ><strong>+2.65</strong>
+                        </div>
+                      </div>
+                    </figure>
+                    <div class="sources">
+                      <a href="https://github.com/vdhung204/vietnamese_chunking"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-github"></use></svg
+                        >Source code</a
+                      ><a
+                        href="https://github.com/vdhung204/vietnamese_chunking/blob/main/FINAL_RESEARCH_SUMMARY.md"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-file"></use></svg
+                        >Research report</a
+                      >
+                    </div>
+                  </div>
+                </details>
+                <a
+                  aria-label="GitHub · Vietnamese Semantic Chunking"
+                  href="https://github.com/vdhung204/vietnamese_chunking"
+                  ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#icon-github"></use></svg
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project" id="youtube-ai" data-type="rag">
+            <div class="cover app-views">
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/learntube-home-small.webp"
+                width="240"
+                height="403"
+                alt="LearnTube · Home"
+              />
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/learntube-quiz-small.webp"
+                width="240"
+                height="412"
+                alt="LearnTube · Quiz"
+              />
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/learntube-review-small.webp"
+                width="240"
+                height="418"
+                alt="LearnTube · Results"
+              />
+            </div>
+            <div class="body">
+              <span class="category">GenAI · RAG</span>
+              <h3>LearnTube</h3>
+              <p>
+                A learning assistant that turns YouTube videos into quizzes and flashcards linked to
+                the relevant moments in the video.
+              </p>
+              <strong class="result"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >AI & backend on a team of four</strong
+              >
+              <ul class="tags">
+                <li>Python</li>
+                <li>ChromaDB</li>
+                <li>Gemini API</li>
+              </ul>
+              <div class="project-actions">
+                <details>
+                  <summary>View details<span class="sr"> · LearnTube</span></summary>
+                  <div class="study">
+                    <span class="category">AI & Backend Developer · Team of four</span>
+                    <h3 class="study-title">LearnTube</h3>
+                    <p>
+                      When a learner misses a question, LearnTube recommends a topic to review and
+                      the video segment to revisit. I built retrieval, source validation, and the
+                      logic behind the quizzes and flashcards.
+                    </p>
+                    <p>
+                      I kept timestamps attached throughout the pipeline and used semantic
+                      similarity to catch duplicate questions even when the wording changed.
+                    </p>
+                    <figure class="screenshots">
+                      <div class="app-views">
+                        <a href="assets/learntube-home.webp" target="_blank" rel="noopener"
+                          ><img
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                            src="assets/learntube-home-small.webp"
+                            width="240"
+                            height="403"
+                            alt=""
+                          />Home</a
+                        >
+                        <a href="assets/learntube-quiz.webp" target="_blank" rel="noopener"
+                          ><img
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                            src="assets/learntube-quiz-small.webp"
+                            width="240"
+                            height="412"
+                            alt=""
+                          />Quiz</a
+                        >
+                        <a href="assets/learntube-review.webp" target="_blank" rel="noopener"
+                          ><img
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                            src="assets/learntube-review-small.webp"
+                            width="240"
+                            height="418"
+                            alt=""
+                          />Results</a
+                        >
+                      </div>
+                      <figcaption>
+                        Select a screen to view the original screenshot from the team’s
+                        presentation.
+                      </figcaption>
+                    </figure>
+                    <ol class="pipeline">
+                      <li>
+                        <b>Prepare transcripts</b>
+                        <p>
+                          Clean and split transcripts in Python while preserving each segment’s
+                          start time.
+                        </p>
+                      </li>
+                      <li>
+                        <b>Retrieve passages</b>
+                        <p>
+                          Embed the text with Sentence Transformers and search ChromaDB for relevant
+                          segments.
+                        </p>
+                      </li>
+                      <li>
+                        <b>Build study material</b>
+                        <p>
+                          Generate content with Gemini, validate it against the source, and link it
+                          back to the video.
+                        </p>
+                      </li>
+                    </ol>
+                    <div class="sources">
+                      <a href="https://github.com/vdhung204/youtube-ai-learning-assistant"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-github"></use></svg
+                        >Source code</a
+                      >
+                    </div>
+                  </div>
+                </details>
+                <a
+                  aria-label="GitHub · LearnTube"
+                  href="https://github.com/vdhung204/youtube-ai-learning-assistant"
+                  ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#icon-github"></use></svg
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project" id="tennis" data-type="vision">
+            <div class="cover">
+              <img
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                src="assets/tracking-poster.webp"
+                width="848"
+                height="477"
+                alt="Tennis tracking demo with player positions and a court map"
+              />
+            </div>
+            <div class="body">
+              <span class="category">Computer Vision</span>
+              <h3>Tennis Ball Tracking</h3>
+              <p>
+                Detecting a tennis ball frame by frame and tracing its path on the original footage
+                with OpenCV.
+              </p>
+              <strong class="result"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >80.57% F1 on the held-out test set</strong
+              >
+              <ul class="tags">
+                <li>PyTorch</li>
+                <li>OpenCV</li>
+                <li>YOLO11s</li>
+              </ul>
+              <div class="project-actions">
+                <details>
+                  <summary>View details<span class="sr"> · Tennis Ball Tracking</span></summary>
+                  <div class="study">
+                    <span class="category">Individual project · Computer vision</span>
+                    <h3 class="study-title">Tennis Ball Tracking</h3>
+                    <p>
+                      I extracted video frames, annotated ball centers in CVAT, and separated
+                      rallies into training, validation, and test sets. I evaluated CNN, TrackNetV2,
+                      and YOLO11 under the same protocol.
+                    </p>
+                    <p>
+                      With a five-pixel center tolerance across 4,673 test frames, the YOLO11s
+                      baseline scored 80.57% F1. The configuration chosen on validation scored
+                      75.37% on the same test set, so the demo uses the baseline.
+                    </p>
+                    <video
+                      aria-label="Tennis ball trajectory demo"
+                      muted
+                      playsinline
+                      controls
+                      preload="none"
+                      data-poster="assets/tracking-poster.webp"
+                      src="assets/tracking.mp4"
+                    ></video>
+                    <div class="sources">
+                      <a href="https://github.com/vdhung204/tennis-ball-tracking"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-github"></use></svg
+                        >Source code</a
+                      ><a
+                        href="https://github.com/vdhung204/tennis-ball-tracking/blob/main/demo/README.md"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-file"></use></svg
+                        >Demo notes</a
+                      >
+                    </div>
+                  </div>
+                </details>
+                <a
+                  aria-label="GitHub · Tennis Ball Tracking"
+                  href="https://github.com/vdhung204/tennis-ball-tracking"
+                  ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#icon-github"></use></svg
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="wrap section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical skills</h2>
+        <div class="skills">
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" /></svg
+              >Programming
+            </h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>C/C++</li>
+              <li>Java</li>
+              <li>C#</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M12 6a3.5 3.5 0 0 0-7 0 4 4 0 0 0-2 6.5 4.3 4.3 0 0 0 2 6A3.7 3.7 0 0 0 12 18V6Zm0 0a3.5 3.5 0 0 1 7 0 4 4 0 0 1 2 6.5 4.3 4.3 0 0 1-2 6A3.7 3.7 0 0 1 12 18M5 6q0 2 2 2m-2 10q0-3 3-3m11-9q0 2-2 2m2 10q0-3-3-3"
+                /></svg
+              >AI & Machine Learning
+            </h3>
+            <ul class="tags">
+              <li>PyTorch</li>
+              <li>scikit-learn</li>
+              <li>OpenCV</li>
+              <li>Sentence Transformers</li>
+            </ul>
+          </div>
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-layers"></use></svg
+              >RAG & tools
+            </h3>
+            <ul class="tags">
+              <li>ChromaDB</li>
+              <li>Ollama</li>
+              <li>Git</li>
+              <li>Streamlit</li>
+              <li>CVAT</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <div class="wrap section credentials">
+        <section aria-labelledby="education-title">
+          <h2 id="education-title">Education</h2>
+          <div class="education">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 4 12 0v-6m4-2v7" />
+            </svg>
+            <div>
+              <h3>University of Transport and Communications</h3>
+              <p>Engineer’s Degree in Information Technology · 2022 – present</p>
+            </div>
+          </div>
+        </section>
+        <section id="certificates" aria-labelledby="cert-title">
+          <h2 id="cert-title">Certifications</h2>
+          <div class="certs">
+            <a href="https://coursera.org/verify/professional-cert/WMEWMYL3BKQF"
+              ><svg class="google" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-google"></use>
+              </svg>
+              <div>
+                <h3>Google AI Professional Certificate</h3>
+                <p>Coursera · Dec 2026</p>
+              </div>
+              <span
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >Verify</span
+              ></a
+            ><a href="https://coursera.org/verify/professional-cert/K12VUF71OTIR"
+              ><svg class="google" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-google"></use>
+              </svg>
+              <div>
+                <h3>Google Cybersecurity Professional Certificate</h3>
+                <p>Coursera · Nov 2026</p>
+              </div>
+              <span
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-check"></use></svg
+                >Verify</span
+              ></a
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="invitation">
+          <div>
+            <h2>Get in touch</h2>
+            <p>I’m available for a full-time internship or an entry-level AI engineering role.</p>
+          </div>
+          <div class="email">
+            <a href="mailto:vuongduchung2004@gmail.com"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-mail"></use></svg
+              >vuongduchung2004@gmail.com</a
+            ><button hidden type="button" aria-label="Copy email">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="8" y="8" width="13" height="13" rx="3" />
+                <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2" />
+              </svg></button
+            ><span role="status"></span>
+          </div>
+        </div>
+        <div class="bottom">
+          <a href="#top">© Vương Đức Hùng</a>
+          <div class="social">
+            <a href="https://github.com/vdhung204"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-github"></use></svg
+              >GitHub</a
+            ><a href="https://www.linkedin.com/in/vdhung204/"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-linkedin"></use></svg
+              >LinkedIn</a
+            ><a href="assets/AI_ENGINEER_VUONG_DUC_HUNG_CV.pdf"
+              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-file"></use></svg
+              >View CV</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="study-title">
+      <div class="window">
+        <form method="dialog">
+          <button aria-label="Close" autofocus>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-close"></use>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </body>
+</html>
