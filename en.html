@@ -3,11 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vương Đức Hùng · AI Engineer</title>
+    <title>Vương Đức Hùng · AI Engineer | NLP, RAG and Computer Vision</title>
     <meta
       name="description"
-      content="Vương Đức Hùng’s AI engineering portfolio. Explore Vietnamese retrieval benchmarks, LearnTube’s learning tools, and a tennis ball tracking demo."
+      content="Vương Đức Hùng is seeking an AI engineering internship or entry-level role. Explore projects in Vietnamese text retrieval, RAG and tennis ball tracking."
     />
+    <link rel="canonical" href="https://hungvd.com/en.html" />
+    <link rel="alternate" hreflang="vi" href="https://hungvd.com/" />
+    <link rel="alternate" hreflang="en" href="https://hungvd.com/en.html" />
+    <link rel="alternate" hreflang="x-default" href="https://hungvd.com/" />
     <meta name="theme-color" content="#ffffff" />
     <script>
       // Apply an explicit preference before the first paint, even on a dark OS.
@@ -17,15 +21,31 @@
         }
       } catch {}
     </script>
-    <meta property="og:title" content="Vương Đức Hùng · AI Engineer" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Vương Đức Hùng" />
+    <meta property="og:url" content="https://hungvd.com/en.html" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:title" content="Vương Đức Hùng · AI Engineer | NLP, RAG and Computer Vision" />
     <meta
       property="og:description"
-      content="Vương Đức Hùng’s AI engineering portfolio. Explore Vietnamese retrieval benchmarks, LearnTube’s learning tools, and a tennis ball tracking demo."
+      content="Vương Đức Hùng is seeking an AI engineering internship or entry-level role. Explore projects in Vietnamese text retrieval, RAG and tennis ball tracking."
     />
-    <meta property="og:type" content="website" />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="alternate" hreflang="vi" href="index.html" />
-    <link rel="alternate" hreflang="en" href="en.html" />
+    <meta property="og:image" content="https://hungvd.com/assets/portfolio-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vương Đức Hùng · AI Engineer · Machine Learning · NLP &amp; RAG · Computer Vision" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vương Đức Hùng · AI Engineer | NLP, RAG and Computer Vision" />
+    <meta
+      name="twitter:description"
+      content="Vương Đức Hùng is seeking an AI engineering internship or entry-level role. Explore projects in Vietnamese text retrieval, RAG and tennis ball tracking."
+    />
+    <meta name="twitter:image" content="https://hungvd.com/assets/portfolio-preview.png" />
+    <meta name="twitter:image:alt" content="Vương Đức Hùng · AI Engineer · Machine Learning · NLP &amp; RAG · Computer Vision" />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg" />
     <link
       rel="preload"
       as="image"
@@ -157,10 +177,14 @@
           <div class="copy">
             <p class="available">Open to work</p>
             <h1 id="name">Vương Đức Hùng <span>AI Engineer</span></h1>
+            <p class="specialties" lang="en">
+              Machine Learning · NLP &amp; RAG · Computer Vision
+            </p>
             <p class="pitch">
-              I’m a final-year IT student with a foundation in machine learning and deep learning. I
-              want to work with real-world data, collaborate with engineers to bring AI models into
-              products, and improve those models based on user feedback.
+              I'm a final-year Information Technology student at the University of Transport and
+              Communications, pursuing a career in AI engineering. I have hands-on experience
+              building and evaluating AI systems in NLP, RAG, and computer vision. My goal is to
+              develop AI solutions that solve real-world problems.
             </p>
             <div class="actions">
               <a class="button primary" href="#work"
@@ -223,13 +247,13 @@
               <span class="category">NLP · RAG</span>
               <h3>Vietnamese Semantic Chunking</h3>
               <p>
-                Testing how to split Vietnamese documents so one retrieved passage contains all the
-                evidence needed to answer a question.
+                I compared ways to split Vietnamese text so a single retrieved passage contains all
+                the evidence needed to answer a question.
               </p>
               <strong class="result"
                 ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
                   <use href="#icon-check"></use></svg
-                >Improved recall in 16 of 16 settings</strong
+                >Removing overlap improved full-evidence retrieval in all 16 settings</strong
               >
               <ul class="tags">
                 <li>Python</li>
@@ -245,13 +269,20 @@
                     <span class="category">Independent research</span>
                     <h3 class="study-title">Vietnamese Semantic Chunking</h3>
                     <p>
-                      I built a Streamlit Q&A prototype using Qwen via Ollama. Each answer comes
-                      with its source passages so readers can check the evidence.
+                      I built a Streamlit Q&amp;A app using Qwen via Ollama. Each answer includes
+                      the source passages so readers can check the evidence.
                     </p>
                     <p>
-                      I compared five baselines and five variants on Vietnamese XQuAD and MLQA.
-                      Removing adaptive overlap improved single-chunk complete-evidence recall in
-                      all 16 settings. The chart shows the eight settings that used the skip policy.
+                      I compared semantic chunking with five baselines and five variants on the
+                      Vietnamese subsets of XQuAD and MLQA. Full-evidence retrieval measures the
+                      share of questions for which at least one passage within the token budget
+                      contains all the required evidence from the correct source.
+                    </p>
+                    <p>
+                      Keeping the same chunk boundaries and removing adaptive overlap improved
+                      recall in all 16 settings. I tested four dataset configurations, each with
+                      two token budgets (400 and 800) and two passage selection policies (Stop and
+                      Skip).
                     </p>
                     <figure class="screenshots">
                       <a href="assets/lab-results.webp" target="_blank" rel="noopener">
@@ -274,10 +305,10 @@
                       </figcaption>
                     </figure>
                     <figure class="chart">
-                      <figcaption>Recall gains without overlap</figcaption>
+                      <figcaption>Gains in full-evidence retrieval</figcaption>
                       <p>
-                        Percentage point gains over adaptive overlap at the same token budget, using
-                        the skip policy.
+                        The chart shows the eight Skip settings. Each bar gives the gain in
+                        percentage points over adaptive overlap at the same token budget.
                       </p>
                       <fieldset hidden>
                         <legend class="sr">Token budget</legend>
@@ -375,13 +406,13 @@
               <span class="category">GenAI · RAG</span>
               <h3>LearnTube</h3>
               <p>
-                A learning assistant that turns YouTube videos into quizzes and flashcards linked to
-                the relevant moments in the video.
+                A Chrome extension that turns YouTube videos into quizzes and flashcards linked to
+                the relevant moments in each video.
               </p>
               <strong class="result"
                 ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
                   <use href="#icon-check"></use></svg
-                >AI & backend on a team of four</strong
+                >Built all AI and RAG features on a team of four</strong
               >
               <ul class="tags">
                 <li>Python</li>
@@ -392,16 +423,19 @@
                 <details>
                   <summary>View details<span class="sr"> · LearnTube</span></summary>
                   <div class="study">
-                    <span class="category">AI & Backend Developer · Team of four</span>
+                    <span class="category">AI &amp; RAG development · Team of four</span>
                     <h3 class="study-title">LearnTube</h3>
                     <p>
-                      When a learner misses a question, LearnTube recommends a topic to review and
-                      the video segment to revisit. I built retrieval, source validation, and the
-                      logic behind the quizzes and flashcards.
+                      I was responsible for all AI and RAG development on our four-person team,
+                      from processing transcripts to generating and validating study materials.
+                      When learners miss a question, LearnTube suggests what to review and links to
+                      the relevant video segment.
                     </p>
                     <p>
-                      I kept timestamps attached throughout the pipeline and used semantic
-                      similarity to catch duplicate questions even when the wording changed.
+                      I wrote task-specific prompts that require Gemini to quote the transcript.
+                      The system validates requests and responses against their schemas, checks
+                      quotes against the source text, and uses semantic similarity to filter out
+                      duplicate questions.
                     </p>
                     <figure class="screenshots">
                       <div class="app-views">
@@ -446,24 +480,32 @@
                     </figure>
                     <ol class="pipeline">
                       <li>
-                        <b>Prepare transcripts</b>
+                        <b>Transcript processing</b>
                         <p>
-                          Clean and split transcripts in Python while preserving each segment’s
-                          start time.
+                          Clean transcripts in Python, remove repeated text, and split the text
+                          into chunks while preserving timestamps.
                         </p>
                       </li>
                       <li>
-                        <b>Retrieve passages</b>
+                        <b>Semantic search</b>
                         <p>
-                          Embed the text with Sentence Transformers and search ChromaDB for relevant
-                          segments.
+                          Embed each chunk with Sentence Transformers and retrieve relevant
+                          passages from a local ChromaDB index.
                         </p>
                       </li>
                       <li>
-                        <b>Build study material</b>
+                        <b>Prompt engineering and input/output schemas</b>
                         <p>
-                          Generate content with Gemini, validate it against the source, and link it
-                          back to the video.
+                          Validate the video ID, text, and timestamps for each passage before
+                          adding the selected passages to the prompt.
+                        </p>
+                      </li>
+                      <li>
+                        <b>Structured output validation</b>
+                        <p>
+                          Request JSON from Gemini with a question or flashcard, a source chunk ID,
+                          and a quote. Verify each quote before linking to the corresponding
+                          timestamp.
                         </p>
                       </li>
                     </ol>
@@ -472,6 +514,11 @@
                         ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
                           <use href="#icon-github"></use></svg
                         >Source code</a
+                      ><a
+                        href="https://github.com/vdhung204/youtube-ai-learning-assistant/blob/main/OWNERS.md"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-file"></use></svg
+                        >Team responsibilities</a
                       >
                     </div>
                   </div>
@@ -502,13 +549,13 @@
               <span class="category">Computer Vision</span>
               <h3>Tennis Ball Tracking</h3>
               <p>
-                Detecting a tennis ball frame by frame and tracing its path on the original footage
-                with OpenCV.
+                I compared three models for tennis ball tracking and used OpenCV to plot the ball’s
+                trajectory on video.
               </p>
               <strong class="result"
                 ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
                   <use href="#icon-check"></use></svg
-                >80.57% F1 on the held-out test set</strong
+                >YOLO11s scored 80.57% F1 on 4,673 test frames with a 5-pixel center tolerance</strong
               >
               <ul class="tags">
                 <li>PyTorch</li>
@@ -522,14 +569,19 @@
                     <span class="category">Individual project · Computer vision</span>
                     <h3 class="study-title">Tennis Ball Tracking</h3>
                     <p>
-                      I extracted video frames, annotated ball centers in CVAT, and separated
-                      rallies into training, validation, and test sets. I evaluated CNN, TrackNetV2,
-                      and YOLO11 under the same protocol.
+                      I extracted video frames, annotated ball centers in CVAT, and split rallies
+                      into training, validation, and test sets. I evaluated a CNN, TrackNetV2, and
+                      YOLO11 using the same protocol.
                     </p>
                     <p>
-                      With a five-pixel center tolerance across 4,673 test frames, the YOLO11s
-                      baseline scored 80.57% F1. The configuration chosen on validation scored
-                      75.37% on the same test set, so the demo uses the baseline.
+                      After offline tracking, the YOLO11s baseline scored 80.57% F1 on 4,673 test
+                      frames. The configuration selected on the validation set scored 75.37% F1 on
+                      the same test set. The demo uses the baseline.
+                    </p>
+                    <p>
+                      I excluded frames marked as uncertain and used a 5-pixel center tolerance in
+                      a 512 × 288 coordinate system. When the ball was present, a prediction
+                      outside that radius counted as both a false positive and a false negative.
                     </p>
                     <video
                       aria-label="Tennis ball trajectory demo"
@@ -545,6 +597,11 @@
                         ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
                           <use href="#icon-github"></use></svg
                         >Source code</a
+                      ><a
+                        href="https://github.com/vdhung204/tennis-ball-tracking/blob/main/experiments/phase3_colab/RESULTS.md"
+                        ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                          <use href="#icon-file"></use></svg
+                        >Evaluation results</a
                       ><a
                         href="https://github.com/vdhung204/tennis-ball-tracking/blob/main/demo/README.md"
                         ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
@@ -577,10 +634,10 @@
             </h3>
             <ul class="tags">
               <li>Python</li>
+              <li>SQL</li>
               <li>C/C++</li>
               <li>Java</li>
               <li>C#</li>
-              <li>SQL</li>
             </ul>
           </div>
           <div>
@@ -589,27 +646,54 @@
                 <path
                   d="M12 6a3.5 3.5 0 0 0-7 0 4 4 0 0 0-2 6.5 4.3 4.3 0 0 0 2 6A3.7 3.7 0 0 0 12 18V6Zm0 0a3.5 3.5 0 0 1 7 0 4 4 0 0 1 2 6.5 4.3 4.3 0 0 1-2 6A3.7 3.7 0 0 1 12 18M5 6q0 2 2 2m-2 10q0-3 3-3m11-9q0 2-2 2m2 10q0-3-3-3"
                 /></svg
-              >AI & Machine Learning
+              >Machine Learning &amp; Deep Learning
             </h3>
             <ul class="tags">
               <li>PyTorch</li>
               <li>scikit-learn</li>
-              <li>OpenCV</li>
-              <li>Sentence Transformers</li>
+              <li>Model Evaluation</li>
             </ul>
           </div>
           <div>
             <h3>
               <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
                 <use href="#icon-layers"></use></svg
-              >RAG & tools
+              >NLP &amp; Generative AI
             </h3>
             <ul class="tags">
+              <li>RAG</li>
+              <li>Semantic Search</li>
+              <li>Prompt Engineering</li>
+              <li>Sentence Transformers</li>
+              <li>Gemini API</li>
+            </ul>
+          </div>
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                <circle cx="12" cy="12" r="3" /></svg
+              >Computer Vision
+            </h3>
+            <ul class="tags">
+              <li>OpenCV</li>
+              <li>YOLO</li>
+              <li>Object Detection</li>
+              <li>CVAT</li>
+            </ul>
+          </div>
+          <div>
+            <h3>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="m7 9 3 3-3 3m6 0h4" /></svg
+              >Tools
+            </h3>
+            <ul class="tags">
+              <li>Git</li>
               <li>ChromaDB</li>
               <li>Ollama</li>
-              <li>Git</li>
               <li>Streamlit</li>
-              <li>CVAT</li>
             </ul>
           </div>
         </div>
@@ -623,7 +707,11 @@
             </svg>
             <div>
               <h3>University of Transport and Communications</h3>
-              <p>Engineer’s Degree in Information Technology · 2022 – present</p>
+              <p>Engineer’s degree in Information Technology</p>
+              <p>
+                <time datetime="2022-10">Oct 2022</time> – <time datetime="2027-06">Jun 2027</time>
+                (expected graduation)
+              </p>
             </div>
           </div>
         </section>
@@ -666,19 +754,32 @@
         <div class="invitation">
           <div>
             <h2>Get in touch</h2>
-            <p>I’m available for a full-time internship or an entry-level AI engineering role.</p>
+            <p>
+              I’m looking for a full-time AI engineering internship or an entry-level AI engineer
+              role. If your team is hiring, please email or call me.
+            </p>
           </div>
-          <div class="email">
-            <a href="mailto:vuongduchung2004@gmail.com"
-              ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
-                <use href="#icon-mail"></use></svg
-              >vuongduchung2004@gmail.com</a
-            ><button hidden type="button" aria-label="Copy email">
+          <div class="contact-details">
+            <div class="email">
+              <a href="mailto:vuongduchung2004@gmail.com"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-mail"></use></svg
+                >vuongduchung2004@gmail.com</a
+              ><button hidden type="button" aria-label="Copy email">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="8" y="8" width="13" height="13" rx="3" />
+                  <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2" />
+                </svg></button
+              ><span role="status"></span>
+            </div>
+            <a href="tel:+84383268699" aria-label="Call +84 383 268 699">
               <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
-                <rect x="8" y="8" width="13" height="13" rx="3" />
-                <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2" />
-              </svg></button
-            ><span role="status"></span>
+                <path
+                  d="M7 3H4a2 2 0 0 0-2 2c0 9.4 7.6 17 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a15 15 0 0 1-7-7l2-2-2-5Z"
+                />
+              </svg>
+              +84 383 268 699
+            </a>
           </div>
         </div>
         <div class="bottom">

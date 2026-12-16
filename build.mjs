@@ -37,7 +37,9 @@ for (const page of ["index.html", "en.html"]) {
   writeFileSync("dist/" + page, html);
 }
 copyFileSync("assets/manrope-LICENSE.txt", "dist/manrope-LICENSE.txt");
-copyFileSync(".nojekyll", "dist/.nojekyll");
+for (const file of [".nojekyll", "robots.txt", "sitemap.xml"]) {
+  copyFileSync(file, "dist/" + file);
+}
 
 // On hosts that read _headers, publish dist at the domain root.
 writeFileSync(

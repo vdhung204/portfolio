@@ -32,13 +32,6 @@ addEventListener("storage", (event) => {
   if (event.key === "vdh-theme" || event.key === null) applyTheme(event.newValue === "dark");
 });
 
-// Resolve the language pair against the actual host and repository subpath.
-if (location.protocol.startsWith("http")) {
-  for (const alternate of all("link[hreflang]")) {
-    alternate.href = new URL(alternate.getAttribute("href"), document.baseURI).href;
-  }
-}
-
 // Keep navigation and project links usable without scripting.
 const header = one("header");
 const menu = one(".menu");
